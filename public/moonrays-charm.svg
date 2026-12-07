@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 292" width="240" height="292" fill="none">
+  <defs>
+    <linearGradient id="silverFrame" x1="40" y1="12" x2="200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f5f0"/>
+      <stop offset="35%" stop-color="#c2beb6"/>
+      <stop offset="68%" stop-color="#6b6760"/>
+      <stop offset="100%" stop-color="#e5e1d8"/>
+    </linearGradient>
+    <linearGradient id="innerBody" x1="70" y1="70" x2="180" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#29282b"/>
+      <stop offset="50%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#353338"/>
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="88" y1="106" x2="165" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e9e4da"/>
+      <stop offset="55%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f3efe6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hanging ring centered near top edge (y ~ 15) -->
+  <circle cx="120" cy="18" r="12" stroke="url(#silverFrame)" stroke-width="5.5"/>
+  <circle cx="120" cy="18" r="9.5" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Top clasp connector -->
+  <rect x="111" y="28" width="18" height="20" rx="6" fill="url(#silverFrame)"/>
+  <rect x="114.5" y="31" width="11" height="14" rx="4" fill="#1b1a1d"/>
+
+  <!-- Pendant outer metallic frame (Moonrays OTT Cinema Tag) -->
+  <rect x="34" y="46" width="172" height="224" rx="34" fill="url(#silverFrame)"/>
+  <rect x="42" y="54" width="156" height="208" rx="28" fill="url(#innerBody)"/>
+  <rect x="44" y="56" width="152" height="204" rx="26" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.2"/>
+
+  <!-- Inner crescent moon + play emblem -->
+  <path
+    d="M148 112C139 102 125 97 110 99C85 102 68 125 71 150C74 175 97 192 122 189C137 187 149 179 156 167C144 174 128 175 115 167C99 158 93 137 102 121C108 110 120 104 132 105C138 106 143 108 148 112Z"
+    fill="url(#accentGlow)"
+  />
+  <polygon points="124,126 162,147 124,168" fill="url(#silverFrame)"/>
+  <polygon points="127,131 154,147 127,163" fill="#17161a"/>
+  <polygon points="130,136 148,147 130,158" fill="url(#accentGlow)"/>
+
+  <!-- Subtle bottom engraved plate -->
+  <rect x="74" y="216" width="92" height="22" rx="11" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  <text
+    x="120"
+    y="231"
+    text-anchor="middle"
+    fill="#e8e3d9"
+    font-family="Arial, sans-serif"
+    font-size="11"
+    font-weight="700"
+    letter-spacing="2.4"
+  >
+    4K • OTT
+  </text>
+</svg>
